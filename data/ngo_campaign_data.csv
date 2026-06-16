@@ -1,0 +1,43 @@
+Campaign Name,Date,Funds Raised,Volunteers Joined,Social Media Reach,Number of Beneficiaries,Donation Source,Campaign Cost,Region
+Clean Water Initiative,2024-01-15,45200,38,125000,520,Individual Donors,12000,North America
+Clean Water Initiative,2024-02-10,51800,42,142000,580,Corporate Sponsors,11500,North America
+Clean Water Initiative,2024-03-08,48900,45,138000,610,Individual Donors,11800,North America
+Education for All,2024-01-20,38500,55,98000,890,Corporate Sponsors,15000,Europe
+Education for All,2024-02-18,42100,62,105000,920,Government Grants,14500,Europe
+Education for All,2024-03-22,39800,58,102000,875,Individual Donors,14800,Europe
+Healthcare Outreach,2024-01-05,62000,72,185000,1200,Corporate Sponsors,22000,Asia
+Healthcare Outreach,2024-02-12,68500,78,198000,1350,Government Grants,21500,Asia
+Healthcare Outreach,2024-03-15,71200,85,210000,1420,Individual Donors,20800,Asia
+Food Security Drive,2024-01-25,28500,48,75000,2100,Individual Donors,9500,Africa
+Food Security Drive,2024-02-28,31200,52,82000,2250,Corporate Sponsors,9200,Africa
+Food Security Drive,2024-03-30,33800,55,88000,2380,Government Grants,9000,Africa
+Wildlife Conservation,2024-01-12,55200,35,165000,180,Corporate Sponsors,18000,South America
+Wildlife Conservation,2024-02-20,58900,38,172000,195,Individual Donors,17500,South America
+Wildlife Conservation,2024-03-18,61500,40,180000,210,Government Grants,17200,South America
+Disaster Relief Fund,2024-01-08,89000,95,320000,3500,Individual Donors,35000,Asia
+Disaster Relief Fund,2024-02-05,95000,102,345000,3800,Corporate Sponsors,34000,Asia
+Disaster Relief Fund,2024-03-02,102500,110,365000,4100,Government Grants,33500,Asia
+Youth Empowerment,2024-01-30,22400,65,68000,450,Individual Donors,8000,North America
+Youth Empowerment,2024-02-25,24800,70,72000,480,Corporate Sponsors,7800,North America
+Youth Empowerment,2024-03-28,26500,75,76000,510,Government Grants,7500,North America
+Clean Water Initiative,2024-04-12,54200,48,155000,640,Corporate Sponsors,11200,North America
+Education for All,2024-04-15,44500,65,112000,950,Individual Donors,14200,Europe
+Healthcare Outreach,2024-04-08,74500,90,225000,1500,Government Grants,20000,Asia
+Food Security Drive,2024-04-20,35500,58,92000,2450,Individual Donors,8800,Africa
+Wildlife Conservation,2024-04-10,63200,42,188000,225,Corporate Sponsors,17000,South America
+Disaster Relief Fund,2024-04-05,108000,115,380000,4300,Individual Donors,33000,Asia
+Youth Empowerment,2024-04-22,28200,80,80000,540,Corporate Sponsors,7200,North America
+Clean Water Initiative,2024-05-08,56800,50,162000,670,Individual Donors,11000,North America
+Education for All,2024-05-12,46200,68,118000,980,Government Grants,14000,Europe
+Healthcare Outreach,2024-05-15,76800,92,235000,1580,Corporate Sponsors,19500,Asia
+Food Security Drive,2024-05-18,37200,60,95000,2520,Government Grants,8600,Africa
+Wildlife Conservation,2024-05-10,64800,44,195000,240,Individual Donors,16800,South America
+Disaster Relief Fund,2024-05-05,112500,120,395000,4500,Corporate Sponsors,32500,Asia
+Youth Empowerment,2024-05-25,29800,85,84000,570,Individual Donors,7000,North America
+Clean Water Initiative,2024-06-10,58500,52,170000,700,Corporate Sponsors,10800,North America
+Education for All,2024-06-14,47800,72,122000,1010,Individual Donors,13800,Europe
+Healthcare Outreach,2024-06-18,79200,95,248000,1650,Government Grants,19000,Asia
+Food Security Drive,2024-06-22,38900,63,98000,2600,Corporate Sponsors,8400,Africa
+Wildlife Conservation,2024-06-12,66500,46,202000,255,Government Grants,16500,South America
+Disaster Relief Fund,2024-06-08,118000,125,410000,4750,Individual Donors,32000,Asia
+Youth Empowerment,2024-06-28,31500,88,88000,600,Government Grants,6800,North America
