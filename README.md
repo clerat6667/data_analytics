@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NGO Campaign Performance Dashboard
 
 Analyze NGO campaign data and build a performance dashboard using **Excel**, **Python (Pandas)**, and **Power BI**.
@@ -89,3 +90,6 @@ Data analytics/
 ├── requirements.txt
 └── README.md
 ```
+=======
+# data_analytics
+>>>>>>> 3473f88048621333b6345779fa49fb40ae861649
